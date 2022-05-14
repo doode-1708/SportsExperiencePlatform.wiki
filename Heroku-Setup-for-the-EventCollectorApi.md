@@ -16,3 +16,4 @@ Otherwise it is not possible to create an app.
   * `heroku ps:scale web=1`
 * Add contributors to the app:
 ![image](https://user-images.githubusercontent.com/93424446/168417236-00443682-4b1a-472c-b7f1-fcba2452320f.png)
+* the contributors have to configure the heroku git repository `heroku git:remote -a event-collector-api`
