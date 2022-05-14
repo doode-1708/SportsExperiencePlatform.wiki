@@ -14,3 +14,5 @@ Otherwise it is not possible to create an app.
   * when pull request is approved and merged to master: `git push heroku master`
 * Scale:
   * `heroku ps:scale web=1`
+* Add contributors to the app:
+![image](https://user-images.githubusercontent.com/93424446/168417236-00443682-4b1a-472c-b7f1-fcba2452320f.png)
