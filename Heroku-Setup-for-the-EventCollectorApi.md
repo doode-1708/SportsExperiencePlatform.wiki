@@ -18,4 +18,5 @@ Otherwise it is not possible to create an app.
 ![image](https://user-images.githubusercontent.com/93424446/168417236-00443682-4b1a-472c-b7f1-fcba2452320f.png)
 * the contributors have to configure the heroku git repository `heroku git:remote -a event-collector-api`
 * test pushes to heroku
-* if the API uses environemnt variables, then they have to be configured heroku --> apps --> settings --> Config Vars
+* if the API uses environment variables, then they have to be configured heroku --> apps --> settings --> Config Vars
+* to test the API locally, everyone needs the .env file
