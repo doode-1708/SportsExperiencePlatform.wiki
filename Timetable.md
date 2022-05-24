@@ -2,6 +2,9 @@
 - tdidf, take geodata into consideration => Shreetama
 - save the model and try prediction for Shreetama`s model => Daniel, hint from Killian ==> numpy objects
 - language issue => Julian
+  Google translator works, but it is very slow. 
+  Probably we use a separete translation table where already translated events are stored
+
 
 => Simple Model, working notebook
 
