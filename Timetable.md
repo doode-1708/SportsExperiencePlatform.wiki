@@ -1,6 +1,6 @@
 24.5 Tue
 - tdidf, take geodata into consideration => Shreetama
-- save the model and try prediction for Shreetama`s model => Daniel
+- save the model and try prediction for Shreetama`s model => Daniel, hint from Killian ==> numpy objects
 - language issue => Julian
 
 => Simple Model, working notebook
