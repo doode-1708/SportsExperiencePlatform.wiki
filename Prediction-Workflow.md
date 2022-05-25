@@ -1,0 +1,12 @@
+- User logs in
+- API call to our recommendation API is executed
+  - parameters:
+    - user_id
+    - lat
+    - lng
+    - list of past booked events
+- load cosine_sim matrix
+- predict possible events based on past booked events
+- remove old events from list
+- narrow down to geolocation
+- return the results (hopefully there are any left :-) ) 
