@@ -26,6 +26,7 @@
 
 * conclusion
   * it is not possible to create a netflix like recommendation system within 9 days with 3/4 people
+  * good data is the key, during the bootcamp we worked with perfect datasets, now we had to make it perfect
   * we don't have a perfect recommendation, but a working one AND we had a perfect project collaboration with a strict and clear timeline!
   * we had lot of fun and good and intense discussions
   * we learned a lot, not only about the technical stuff, but also what is even possible in that short time period
