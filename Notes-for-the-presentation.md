@@ -7,7 +7,11 @@
         * registration needed for using eventbrite and meetup API
           * **eventbrite**: no possibility to get a list of events --> skipped
           * **meetup**: workaround for getting events for a specific location (keyword search) --> **BUT**
-            * creation of a pro account and registering a OAuth Client (approval from meetup required) needed
+            * creation of a pro account and registering a **OAuth Client** (approval from meetup required) needed
+            * we had to implement the whole OAuth authentication process --> pretty new to everyone
+            * and then it wasn't an API which we heard about during the bootcamp, we had to use **GraphQL**
+    * finally we managed to create an API which queries the meetup API:
+      [Event Collector API](https://event-collector-api.herokuapp.com/meetupql?activity=yoga&lat=52.520008&lon=13.404954&radius=100)
             
   * implementing a recommender system, have we heart about it during the bootcamp???
   * the merge project collaboration itself, no team knew what the other team does and what was exactly needed
