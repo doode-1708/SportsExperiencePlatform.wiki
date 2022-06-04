@@ -14,7 +14,7 @@
       [Event Collector API](https://event-collector-api.herokuapp.com/meetupql?activity=yoga&lat=52.520008&lon=13.404954&radius=100)
             
   * implementing a recommender system, have we heart about it during the bootcamp???
-    * data cleaning
+    * data cleaning (translation, punctuation, regex, etc.)
     * it was pretty new to everyone, even to Killian, therefor it was hard to tell the webdev team what they can expect
     * focused on tfidf and cosine similarity
     * additional filtering for geolocation and events the user looked up
